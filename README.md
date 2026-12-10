@@ -54,8 +54,6 @@ and keeps going to the finish. It can handle several pillars in one run.
 
 > HC-SR04 ECHO is 5 V. Use a voltage divider (e.g. 1 kΩ / 2 kΩ) to bring it down to 3.3 V for the ESP32.
 > Change the pin numbers at the top of the sketch if your wiring is different.
-### Flowchart
-<img width="2920" height="3180" alt="image" src="https://github.com/user-attachments/assets/7cfb9122-8907-4e5f-9113-c974b5ceae49" />
 
 ## Files
 
@@ -108,9 +106,8 @@ the motors as a safety measure.
 
 ## Flowchart
 
-<p align="center">
-  <img src="docs/flowchart.png" alt="Flowchart" width="750">
-</p>
+<img width="2920" height="3180" alt="image" src="https://github.com/user-attachments/assets/10cf9cd5-e935-4f0b-815f-b2126884a0bc" />
+
 
 ## Line-Following Method
 
