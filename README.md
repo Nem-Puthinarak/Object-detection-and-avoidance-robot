@@ -1,6 +1,6 @@
-# Camera-Based Line Following and Pillar Avoidance
+# Camera-Based Line Following and Object Avoidance
 
-Final project: an autonomous robot car that follows a black line with a camera, detects red and
+An autonomous robot car that follows a black line with a camera, detects red and
 green pillars, passes to the **right of red** and the **left of green**, then finds the line again
 and keeps going to the finish. It can handle several pillars in one run.
 
@@ -8,7 +8,15 @@ and keeps going to the finish. It can handle several pillars in one run.
 
 - Nem Puthinarak
 - Hong Sivhuy
+  
+## Contributions
 
+| Nem Puthinarak | Hong Sivhuy  |
+|---|---|
+| YOLOv8 pillar model | Line detection and PD steering |
+| Pillar avoidance logic | Line search and recovery |
+| ESP32 firmware | Wiring and hardware |
+| README and flowchart | Demo videos and testing |
 ## Demo
 
 <table>
