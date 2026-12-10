@@ -54,6 +54,8 @@ and keeps going to the finish. It can handle several pillars in one run.
 
 > HC-SR04 ECHO is 5 V. Use a voltage divider (e.g. 1 kΩ / 2 kΩ) to bring it down to 3.3 V for the ESP32.
 > Change the pin numbers at the top of the sketch if your wiring is different.
+### Flowchart
+<img width="2920" height="3180" alt="image" src="https://github.com/user-attachments/assets/7cfb9122-8907-4e5f-9113-c974b5ceae49" />
 
 ## Files
 
@@ -61,12 +63,8 @@ and keeps going to the finish. It can handle several pillars in one run.
 .
 ├── line_avoid.py                 # Raspberry Pi program
 ├── best.onnx                     # trained YOLOv8 pillar model (green, red, other)
-├── esp32_line_avoid/
-│   └── esp32_line_avoid.ino      # ESP32 sketch
-├── README.md
-└── docs/
-    └── flowchart.png
-```
+├── esp32_line_avoid.ino          # ESP32 sketch
+
 
 ## How to Run
 
